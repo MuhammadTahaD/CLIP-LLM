@@ -1,0 +1,9 @@
+torch
+torchvision
+transformers
+pillow
+numpy
+pandas
+matplotlib
+scikit-learn
+gradio
