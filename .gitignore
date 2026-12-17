@@ -1,9 +1,23 @@
-torch
-torchvision
-transformers
-pillow
-numpy
-pandas
-matplotlib
-scikit-learn
-gradio
+# Notebook clutter
+.ipynb_checkpoints/
+
+# Python clutter
+__pycache__/
+*.pyc
+
+# Secrets (never commit tokens or keys)
+.env
+*.env
+secrets.txt
+
+# Virtual environments
+venv/
+.venv/
+
+# Gradio temporary files
+.gradio/
+flagged/
+
+# Computer-generated files
+.DS_Store
+Thumbs.db
