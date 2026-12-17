@@ -1,12 +1,12 @@
 from pathlib import Path
 
-folder = Path("data/dog")          # run this from the repo root
+folder = Path("data/cat")          # run this from the repo root
 
 # Put the exact file names of your 4 tricky images here
-PUPPY = "berkay-gumustekin-ngqyo2AYYnE-unsplash.jpg"           # becomes dog_17.jpg
-HIDDEN = "connor-home-5tauz4uFeDo-unsplash.jpg"  # becomes dog_18.jpg
-LOW_LIGHT = "brandon-day-oCJuJQqvCzc-unsplash.jpg"   # becomes dog_19.jpg
-FAR = "dog_20.jpg"               # becomes dog_20.jpg
+PUPPY = "kitten.jpg"           # becomes dog_17.jpg
+HIDDEN = "facing away.jpg"  # becomes dog_18.jpg
+LOW_LIGHT = "low_light.jpg"   # becomes dog_19.jpg
+FAR = "curled.jpg"               # becomes dog_20.jpg
 
 tricky = [PUPPY, HIDDEN, LOW_LIGHT, FAR]
 
@@ -25,6 +25,6 @@ for i, p in enumerate(ordered, start=1):
 
 # Step 2: give the final names and print the old -> new list
 for old_name, t, i in temp:
-    new = folder / f"dog_{i:02d}.jpg"
+    new = folder / f"cat_{i:02d}.jpg"
     t.rename(new)
     print(f"{old_name}  ->  {new.name}")
